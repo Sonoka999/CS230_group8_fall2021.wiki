@@ -1,6 +1,9 @@
 500 word minimum
 
 A. Company Name of Ficticious Company (make it a name you would like --treat this like a real startup). Remember this must be a tech company.
+
+AntiVi
+
 B. Long-Term Vision Statement -
 what are the goals?
 where did your idea come from ( a class, a job, a need)?
@@ -24,3 +27,5 @@ how to differentiate from other companies in the field?
 :
 
 F. Slogan - summary in 6 words or less the company's goals/objectives (here are some I have used for different research projects/labs: brining mobility to the low vision, human-centric vision solving real problems).
+
+Protecting your business is our business.
