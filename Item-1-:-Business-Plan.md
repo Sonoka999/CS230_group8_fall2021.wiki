@@ -2,7 +2,7 @@
 
 A. Company Name of Ficticious Company (make it a name you would like --treat this like a real startup). Remember this must be a tech company.
 
-TwentyFive/Eight Fitness Appp
+TwentyFive/Eight Fitness App
 
 B. Long-Term Vision Statement -
 what are the goals?
