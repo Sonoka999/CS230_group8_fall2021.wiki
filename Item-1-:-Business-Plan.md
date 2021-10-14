@@ -9,10 +9,7 @@ what are the goals?
 where did your idea come from ( a class, a job, a need)?
 what is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?
  
-(I forgot to commit the previous write up I had, somehow)
-In the current technological climate, there are many forces that would seek to pry and influence into a company or persons information and technology. Having poor security and protection of ones data and technologies will hinder a companies ability to provide value, and there are many forces that would seek to pry into a companies data and technology, whether they be a hacker looking to steal assets or cause trouble, or a company looking to gather a profile on our client. Obscuring and protecting our clients data and technology would provide a great impact in helping them providing value to their clients.
 
-In the beginning, it might be easier to focus on one or two smaller companies security needs. We might like to hire promising employees for red and blue team, and offer companies penetration testing and follow-up protection. 
 
 C. External opportunites that exist -
 here are some ideas you may consider:
