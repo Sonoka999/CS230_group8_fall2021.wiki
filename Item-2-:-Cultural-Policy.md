@@ -10,3 +10,7 @@ Innovation
 Excellence that comes with smartness
 Hands-on approach
 Small-company-family rapport
+
+A. Core Values 
+Integrity: 
+We believe that everyone's data is their own business and no one should have the right to steal/ use one’s data without their permission. We  have high standards of morality and would never do something that could lose our client’s trust in us. 
