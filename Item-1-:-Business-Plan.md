@@ -9,7 +9,11 @@ what are the goals?
 where did your idea come from ( a class, a job, a need)?
 what is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?
  
-
+Connect and provide fitness services and know-how in order to better the fitness of our customers while providing a platform for our trainers.
+There is no app that currently encourages people to get fit. There is no app that provides personalized fitness plans, and no platform for trainers.
+Purpose- To provide an app that allows our users to connect with our trainers for personalized fitness trainers. Our trainers would provide personalized fitness plans based on the metrics that our users provide them with, whether manually entered or through data collected automatically through smart devices.
+Values- Fitness
+Mission- To make sure everyone is healthy.
 
 C. External opportunites that exist -
 here are some ideas you may consider:
