@@ -2,7 +2,7 @@
 
 A. Company Name of Ficticious Company (make it a name you would like --treat this like a real startup). Remember this must be a tech company.
 
-AntiEye
+TwentyFive/Eight Fitness Appp
 
 B. Long-Term Vision Statement -
 what are the goals?
