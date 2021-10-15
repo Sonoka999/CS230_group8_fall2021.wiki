@@ -11,7 +11,7 @@ what is the purpose, values and mission? List 2 or 3 key questions that will gui
  
 Connect and provide fitness services and know-how in order to better the fitness of our customers while providing a platform for our trainers.
 There is no app that currently encourages people to get fit. There is no app that provides personalized fitness plans, and no platform for trainers.
-Purpose- To provide an app that allows our users to connect with our trainers for personalized fitness trainers. Our trainers would provide personalized fitness plans based on the metrics that our users provide them with, whether manually entered or through data collected automatically through smart devices.
+Purpose- To provide an app that allows our users to connect with our trainers for personalized fitness training. Our trainers would provide personalized fitness plans based on the metrics that our users provide them with, whether manually entered or through data collected automatically through smart devices.
 Values- Fitness
 Mission- To make sure everyone is healthy.
 
