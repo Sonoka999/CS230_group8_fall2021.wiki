@@ -27,8 +27,11 @@ Give REAL ideas not fake ones.   Mention real companies and provide links to the
 D. Teams - Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company. Read this for more detailed discussion and example.
 
 Mohammed Loqman
+<insert image>
+Mohammed is a student of Science at California State University East Bay. He is pursuing his bachelor’s degree in the field of computer science. Mohammed is also a member of the school’s IEEE club. He has worked on a lot of class projects throughout his school years; most notable of them was the Android fitness application. Mohammed also serves as a co-founder and COO at Fitness28/8. The goal of Fitness25/8 is to create a mobile software application where trainers and trainee can interact with eachother in a more personalized setting. 
 
-Mohammed is a student of Science at California State University East Bay. He is pursuing his bachelor’s degree in the field of computer science. Mohammed is also a member of the school’s IEEE club. He has worked on a lot of class projects throughout his school years; most notable of them was the Android fitness application. Mohammed also serves as a co-founder and COO at Antivi. The goal of Antivi is to create a mobile software application where people can track what and protect what is being shared of their data. 
+Luke
+
 
 
 E. Strategy: for next 3 to 5 years. In addition, please share at least one case studyu of the closest potential competitor and what you learned from it in terms of maximizing the startups potential for the future.
