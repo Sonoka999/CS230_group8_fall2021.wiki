@@ -11,9 +11,12 @@ what is the purpose, values and mission? List 2 or 3 key questions that will gui
  
 Connect and provide fitness services and know-how in order to better the fitness of our customers while providing a platform for our trainers.
 There is no app that currently encourages people to get fit. There is no app that provides personalized fitness plans, and no platform for trainers.
+
 Purpose- To provide an app that allows our users to connect with our trainers for personalized fitness training. Our trainers would provide personalized fitness plans based on the metrics that our users provide them with, whether manually entered or through data collected automatically through smart devices.
-Values- Connecting people to their fitness.
-Mission- To connect people to their fitness, building positive connections and reliable service.
+
+Values- Reliability and reputability in our services. Inspire commitment and consistency in our clients-.
+
+Mission- Connecting people to their fitness. Our clients should be able to build positive connections from which they can draw positivity and motivation, and we will provide reliable trainers to help guide them.
 
 C. External opportunites that exist -
 here are some ideas you may consider:
@@ -24,7 +27,7 @@ special conferences, trade meetings where you could present your product/service
 give aways, hackathons, promotional deals, etc.
 Give REAL ideas not fake ones.   Mention real companies and provide links to their homepage.   For venture capital (VC) give websites and discuss why THAT VC would be interested in YOUR startup (they specialize in human computing and your headphones would fit the profile of there past investments),  Special conferences & how they fit with YOUR product/service and give URL
 
-We might be able to partner up with vendors and companies that sell smart fitness technology, such as fitbit or apple with their watches, and maybe nike or adidas if they have any smart products they would be interested in promoting and could work with our application.
+We might be able to partner up with vendors and companies that sell smart fitness technology, such as FitBit or Apple  with their watches, and maybe nike or adidas if they have any smart products they would be interested in promoting and could work with our application. It might be more likely to find and partner with other companies starting out- but maybe not viable to seek financial support from them. If we make our apps API easily supported and easily understood, companies might be able to use compatibility with our app as a good selling point, giving us a little more business.
 
 
 D. Teams - Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company. Read this for more detailed discussion and example.
