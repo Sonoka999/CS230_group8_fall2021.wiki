@@ -38,15 +38,25 @@ Mohammed is a student of Science at California State University East Bay. He is 
 
 Luke Liu
 
+Luke Liu is a CS Major at CSUEB. Hoping to exercise his skills in mobile and website app development, he hopes he can use his skills to make a positive difference in the world. Luke is a co-founder at Fitness 28/8, and current acting CEO. He hopes that 25/8 will begin to make it easier for people around the world to live a healthier lifestyle.
 
 
 
-E. Strategy: for next 3 to 5 years. In addition, please share at least one case studyu of the closest potential competitor and what you learned from it in terms of maximizing the startups potential for the future.
+E. Strategy: for next 3 to 5 years. In addition, please share at least one case study of the closest potential competitor and what you learned from it in terms of maximizing the startups potential for the future.
 key milestones/checkpoints described by OKRs (read here about OKRS w/ Examples) as it relates to the tech product/service your company will offer.
 how to measure success metrics/measurables on your OKRs for your company. Read here about OKRs and Examples -- note Later in Item 4 you will describe experiements you will create to measure the success of your OKRs
 how to differentiate from other companies in the field?
 :
 
+Fiit (Different app, somewhat related.)
+Social Media networks (To learn how to create a positive website)
+Uber (We might be able to learn from their business model. Though their business practices might be slightly shady...)
+
+We already technically have a working prototype/concept app. We should hopefully be able to get a testing version of the app with network futures within the first 6 months. Try to set up at least one client-trainer link up during this time of testing. 
+We should generate hype for our business- we should try and get at least 2000 followers/likes on our platforms from the city we first plan to launch in.
+I'm not sure if generating revenue for our business will be feasible for the first few years- but if funding becomes scarce, we will have to find paying customers- setting up an open beta might generate some good revenue if it doesn't backfire horribly.
+We should look to deploy our app in a city within 2-3 years. 
+
 F. Slogan - summary in 6 words or less the company's goals/objectives (here are some I have used for different research projects/labs: brining mobility to the low vision, human-centric vision solving real problems).
 
-Trust the process, and result will come.
+Trust the process, and results will come.
