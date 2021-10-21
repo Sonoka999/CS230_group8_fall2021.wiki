@@ -24,13 +24,17 @@ special conferences, trade meetings where you could present your product/service
 give aways, hackathons, promotional deals, etc.
 Give REAL ideas not fake ones.   Mention real companies and provide links to their homepage.   For venture capital (VC) give websites and discuss why THAT VC would be interested in YOUR startup (they specialize in human computing and your headphones would fit the profile of there past investments),  Special conferences & how they fit with YOUR product/service and give URL
 
+We might be able to partner up with vendors and companies that sell smart fitness technology, such as fitbit or apple with their watches, and maybe nike or adidas if they have any smart products they would be interested in promoting and could work with our application.
+
+
 D. Teams - Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company. Read this for more detailed discussion and example.
 
 Mohammed Loqman
 <insert image>
-Mohammed is a student of Science at California State University East Bay. He is pursuing his bachelor’s degree in the field of computer science. Mohammed is also a member of the school’s IEEE club. He has worked on a lot of class projects throughout his school years; most notable of them was the Android fitness application. Mohammed also serves as a co-founder and COO at Fitness28/8. The goal of Fitness25/8 is to create a mobile software application where trainers and trainee can interact with eachother in a more personalized setting. 
+Mohammed is a student of Science at California State University East Bay. He is pursuing his bachelor’s degree in the field of computer science. Mohammed is also a member of the school’s IEEE club. He has worked on a lot of class projects throughout his school years; most notable of them was the Android fitness application. Mohammed also serves as a co-founder and COO at Fitness28/8. The goal of Fitness25/8 is to create a mobile software application where trainers and trainee can interact with each other in a more personalized setting. 
 
-Luke
+Luke Liu
+
 
 
 
