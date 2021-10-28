@@ -37,8 +37,6 @@ Mohammed Loqman
 <insert image>
 Mohammed is a student of Science at California State University East Bay. He is pursuing his bachelor’s degree in the field of computer science. Mohammed is also a member of the school’s IEEE club. He has worked on a lot of class projects throughout his school years; most notable of them was the Android fitness application. Mohammed also serves as a co-founder and COO at Fitness28/8. The goal of Fitness25/8 is to create a mobile software application where trainers and trainee can interact with each other in a more personalized setting. 
 
-Luke Liu
-
 Luke Liu is a CS Major at CSUEB. Hoping to exercise his skills in mobile and website app development, he hopes he can use his skills to make a positive difference in the world. Luke is a co-founder at Fitness 28/8, and current acting CEO. He hopes that 25/8 will begin to make it easier for people around the world to live a healthier lifestyle.
 
 
