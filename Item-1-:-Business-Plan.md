@@ -56,12 +56,11 @@ We should try to pitch to as many different people as we can for investment so w
 We already technically have a working prototype/concept app. We should hopefully be able to get a testing version of the app with network futures within the first 6 months. Try to set up at least one client-trainer link up during this time of testing. 
 We should generate hype for our business- we should try and get at least 2000 followers/likes on our platforms from the city we first plan to launch in.
 I'm not sure if generating revenue for our business will be feasible for the first few years- but if funding becomes scarce, we will have to find paying customers- setting up an open beta might generate some good revenue if it happens to mesh very well with the customers. Let's try to have the beta out in a year. Hopefully we begin turning a profit within 2 years of operation.
-We should look to deploy our app in a city within 2-3 years. 
+We would like to set up partnerships with local gyms and their trainers for people who would like to be trained in person. We should look to deploy this service in a city within 2-3 years. 
 We might also want to open up a shop to sell products related to fitness and our app. We might deploy this before the open beta, so also within a year.
 
 To help differentiate from our competitors- we should be transparent, and have an amazon review system, and perhaps in addition to that, we might want a verification or featuring system so that we might be able to impose our own quality control on our trainers.
 
-We would like to set up partnerships with local gyms and their trainers for people who would like to be trained in personl
 
 **F. Slogan - summary in 6 words or less the company's goals/objectives (here are some I have used for different research projects/labs: brining mobility to the low vision, human-centric vision solving real problems).**
 
