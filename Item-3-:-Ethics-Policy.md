@@ -14,4 +14,15 @@ Committing to deeper interdisiplinarity in AI
 Analyzing race, gender and power in AI
 Developing new policy interventions and strategic litigation
 Building coalitions between researchers, civil society, and organizers within the technology sector
+
+1. Hate speech
+2. Beneficial
+3. Privacy
+4. Built, tested and safe to use
+5. Dress code and conduct
+
+
+
+
+
  
