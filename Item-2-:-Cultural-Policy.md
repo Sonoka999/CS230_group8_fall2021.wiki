@@ -13,7 +13,7 @@ Small-company-family rapport
 
 A. Core Values 
 Integrity: 
-We at Fitness25/8 believe that everyone should have the means to a achieve what they want. We believe body health is very important and if someone wishes to improve themselves, they should have the right resources to start their journey.. We  have high standards of morality and would never do something that could lose our client’s trust in us. 
+We at Fitness25/8 believe that everyone should have the means to achieve what they want. We believe body health is very important and if someone wishes to improve themselves, they should have the right resources to start their journey.. We  have high standards of morality and would never do something that could lose our client’s trust in us. 
 Therefore, we must be trustworthy and loyal to our clients at all times, and honest to a degree about all our faults- all breaches found must be reported to our clients immediately.
 
 B. Motivation:
