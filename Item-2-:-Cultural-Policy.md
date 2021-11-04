@@ -22,6 +22,7 @@ We love being able to provide a platform where people from all over the world ca
 
 C:
 Compassion
+
 Integrity
 Reliability
 Honesty
