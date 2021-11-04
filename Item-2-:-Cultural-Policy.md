@@ -18,7 +18,7 @@ Therefore, we must be trustworthy and loyal to our clients at all times, and hon
 
 B. Motivation:
 
-We love being able to provide a platform where people from all over the world can connect with eachother to attain better body health. We love being able to provide a platform where people can chose a trainer regardless of which part of the world they hail from. We love being able to provide a platform where people can look up to eachother and encourage in a supportive and respectful way. 
+We love being able to provide a platform where people from all over the world can connect with eachother to attain better body health. We love being able to provide a platform where people can choose a trainer regardless of which part of the world they hail from. We love being able to provide a platform where people can look up to eachother and encourage in a supportive and respectful way. 
 
 C:
 Compassion,
