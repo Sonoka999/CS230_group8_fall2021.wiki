@@ -21,10 +21,9 @@ B. Motivation:
 We love being able to provide a platform where people from all over the world can connect with eachother to attain better body health. We love being able to provide a platform where people can chose a trainer regardless of which part of the world they hail from. We love being able to provide a platform where people can look up to eachother and encourage in a supportive and respectful way. 
 
 C:
-Compassion
-
-Integrity
-Reliability
-Honesty
-Progress
+Compassion,
+Integrity,
+Reliability,
+Honesty,
+Progress.
 
