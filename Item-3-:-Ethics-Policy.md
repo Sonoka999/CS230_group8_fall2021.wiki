@@ -20,6 +20,7 @@ Building coalitions between researchers, civil society, and organizers within th
 3. Privacy
 4. Built, tested and safe to use
 5. Dress code and conduct
+6. Transparency
 
 
 
