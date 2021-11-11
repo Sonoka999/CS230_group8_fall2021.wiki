@@ -24,7 +24,10 @@ Building coalitions between researchers, civil society, and organizers within th
 
 
 Board:
+
 Chamanth Palihapitiya
+Chamanth Palihpitiya is a highly-successful bay area entrepreneur and businessman who was also once a part of facebook management team. His main focus at Facebook was user growth, and in just four years, facebook hit 1 billion users. He is the owner of Golden State Warriors, CEO of SocialCapital and chairman at VirginGalactic. 
+	The reason we would love to have Chamanth on board is because Chmanath is very experienced in the user growth side of things. We believe that with Chamanth’s expertise, we would be able to increase our users at a much faster pace.
 
 Ryan Cohen
 
