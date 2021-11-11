@@ -31,6 +31,7 @@ Chamanth Palihpitiya is a highly-successful bay area entrepreneur and businessma
 	The reason we would love to have Chamanth on board is because Chmanath is very experienced in the user growth side of things. We believe that with Chamanth’s expertise, we would be able to increase our users at a much faster pace.
 
 Ryan Cohen
+
 Ryan Cohen is an entrepreneur and an activist investor. He was the founder of Chewy which was known as MrChewy when it was founded. He grew the business revenue of Chewy to 3.5 Billion dollars in 2018. He is well known for making good investment decisions in the tech industry. Some of his investment decisions include Apple. Ryan is the largest individual shareholder at Apple. He is currently a chairman at GameStop, and he is also the chief executive officer of Chewy. 
 	The reason we would like to have Ryan on board is because he is well known for making great decisions for the company. He is well known for making businesses grow on the revenue side of things. We believe that Ryan’s ideas would help to grow our sales and revenue.
 
