@@ -23,6 +23,10 @@ Building coalitions between researchers, civil society, and organizers within th
 6. Transparency
 
 
+Board:
+Chamanth Palihapitiya
+
+Ryan Cohen
 
 
 
