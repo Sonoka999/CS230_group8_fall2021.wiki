@@ -38,7 +38,7 @@ Ryan Cohen is an entrepreneur and an activist investor. He was the founder of Ch
 
 Enshalla Anderson
 
-Enshalla Anderson is currently the director of Google Cloud at Google. She is also a member of the board of directors at Planet Fitness. She has over 25 years of experience in marketing and branding experience. She previously worked at JP morgan, Vivaldi and Siegel+Gale. 
+Enshalla Anderson is currently the director of Google Cloud at Google. She is also a member of the board of directors at Planet Fitness. She has over 25 years of experience in marketing and branding experience. She has previously worked at JP morgan, Vivaldi and Siegel+Gale. 
 	The reason we would like to have Enshalla Anderson on board is because we think that Enshalla would be able to help us with her experience in marketing our brand. Marketing is very important and pivotal for a company’s growth and we believe that with Enshalla on board we could rest easy as she is well known for her expertise in that role. 
 
 
