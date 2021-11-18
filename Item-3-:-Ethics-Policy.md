@@ -16,11 +16,15 @@ Developing new policy interventions and strategic litigation
 Building coalitions between researchers, civil society, and organizers within the technology sector
 
 1. Hate speech
+We have a strict policy against hate speech. We plan to ban any user who uses our platform to spread hate against any individual or community. 
 2. Beneficial
 3. Privacy
 4. Built, tested and safe to use
+Because we have the perosnal information of the users, we undertand that security could be a concern for the users,so We plan to test our app and make it as safe as possible from cyber attacks. 
 5. Dress code and conduct
+Dress code is very important in a social setting, so we plan to make our app as family friendly as possible. 
 6. Transparency
+Transparency is a basis for trust between a company and its users. We plan to be as transparent as possible to our customers, so we could built a strong bond between us. 
 
 
 Board:
