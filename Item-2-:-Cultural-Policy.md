@@ -17,8 +17,8 @@ We at Fitness25/8 believe that everyone should have the means to achieve what th
 Therefore, we must be trustworthy and loyal to our clients at all times, and honest to a degree about all our faults- all breaches found must be reported to our clients immediately.
 
 B. Motivation:
+We at Fitness25/8  love to see our customers succeed using our app. Our main two priorities are customer and employee satisfaction. We love being able to create an app that could be used by customers from all parts of the world. We fear that the data the customers provide to us could be very sensitive to them and so we have a strict privacy policy that the data would not be shared anywhere. We know that staying fit is a hard task and getting the right fitness advice is even harder, so we love being able to create a platform where regular folks can get advice directly from the professionals. 
 
-We love being able to provide a platform where people from all over the world can connect with eachother to attain better body health. We love being able to provide a platform where people can choose a trainer regardless of which part of the world they hail from. We love being able to provide a platform where people can look up to eachother and encourage in a supportive and respectful way. 
 
 C:
 1. Compassion
