@@ -9,11 +9,10 @@ TwentyFive/Eight Fitness App
 **where did your idea come from ( a class, a job, a need)?**
 **what is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?**
  
-Connect and provide fitness services and know-how in order to better the fitness of our customers while providing a platform for our trainers.
-There is no app that currently encourages people to get fit. There is no app that provides personalized fitness plans, and no platform for trainers.
+Connect and provide fitness services and know-how in order to better the fitness of our customers while providing a platform for our trainers. In addition, we would connect users with each other, so that they might share biometrics to show their current progress to other users. They could also share information about fitness events, to encourage meetups.
+There is no app that provides personalized fitness plans, and no platform for trainers.
 
-
-Purpose- To provide an app that allows our users to connect with our trainers for personalized fitness training, and also with each other. Our trainers would provide personalized fitness plans based on the metrics that our users provide them with, whether manually entered or through data collected automatically through smart devices.
+Purpose- To provide an app that allows our users to connect with our trainers for personalized fitness training, and also connect ad draw motivation from other users. Our trainers would provide personalized fitness plans based on the metrics that our users provide them with, whether manually entered or through data collected automatically through smart devices. 
 
 Values- Reliability and reputability in our services. Inspire commitment and consistency in our clients-.
 
@@ -31,6 +30,8 @@ Mission- Connecting people to their fitness. Our clients should be able to build
 As our app is planned to have compatibility with devices like smart watches or smart shoes, we might be able to partner up with vendors and companies that sell smart fitness technology, such as FitBit, Apple, Nike, or Adidas if they have any smart products they would be interested in promoting and could work with our application. 
 
 Perhaps it might be more feasible to partner with another fitness startup looking to boost their own product- smart shoes, for example, have the capability to become a burgeoning field of products, and might benefit from an app with dedicated support and compatability updates from developers looking for a partnership. However, whether or not such a partnership is financially fulfilling would remain to be seen. Still, if we make our apps API easily supported and easily understood, companies might be able to use compatibility with our app as a good selling point, giving us a little more business.
+
+Because our app will likely have some sort of social media function, we could draw funding from people who want to advertise fitness events to local people on our app. This would require a working (and relatively popular) prototype being used by a sizeable amount of people, however.
 
 **D. Teams - Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company. Read this for more detailed discussion and example.**
 
