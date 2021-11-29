@@ -21,6 +21,8 @@ We have a strict policy against hate speech. We plan to ban any user who uses ou
 
 2. Beneficial
 
+We strive to make our app beneficial to the world, and our actions as companies and employees should reflect this spirit.
+
 3. Privacy
 
 4. Built, tested and safe to use
