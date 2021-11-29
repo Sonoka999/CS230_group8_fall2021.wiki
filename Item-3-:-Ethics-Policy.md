@@ -25,8 +25,10 @@ We strive to make our app beneficial to the world, and our actions as companies 
 
 3. Privacy
 
+We promise to respect our users data, and will not sell it to any third parties without consent.
+
 4. Built, tested and safe to use
-Because we have the perosnal information of the users, we undertand that security could be a concern for the users,so We plan to test our app and make it as safe as possible from cyber attacks. 
+Because we have personal information of the users, we understand that security could be a concern for the users, so We plan to test our app and make it as safe as possible from cyber attacks. 
 
 5. Dress code and conduct
 
