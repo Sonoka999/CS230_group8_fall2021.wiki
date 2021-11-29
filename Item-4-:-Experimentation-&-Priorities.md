@@ -8,6 +8,12 @@ These app prototypes would likely start out extremely bare bones. The apps linki
 
 However,  the messaging board would also serve as the prototype for a possible social networking, and as such, we might want to ask users for their geolocational data, that we might look to test if it would creating targeted advertisements based on their social media data and geolocational data might be feasible. We might not want to put advertisements on our prototype app first- it would be too intrusive. Maybe we could try and work with local events to see if referring their events to our clients by word of mouth might generate more interest for their event? This would help see if advertising might work for our event.
 
-The second prototype might need to be a little more concrete- it would mostly function as an app to broadcast the services of trainers to local clients. They would meet in person, but biometric data that we collect and hand to the clients would give them much greater insight about their habits in and outside of the gym, allowing them to customize fitness plans with greater precision. (At least, that's the concept, that's what we're trying to test.) At the very baseline, we're hoping our app can at least function as a quick way to book fitness appointments with local trainers. At this point, we can start thinking about how much our app would charge for these services, and how much we can charge for interactions made through our app on both sides.
+The second prototype might need to be a little more concrete- it would mostly function as an app to broadcast the services of trainers to local clients. They would meet in person, but biometric data that we collect and hand to the clients would give them much greater insight about their habits in and outside of the gym, allowing them to customize fitness plans with greater precision. (At least, that's the concept, that's what we're trying to test.) At the very baseline, we're hoping our app can at least function as a quick way to book fitness appointments with local trainers.
+
+At this point, we can start thinking about how much our app would monetize all of these services, and how much we can charge for interactions made through our app on both sides.
 
 B. Priorities- Give which experiment/hypothesis you will test first --as it is a high priority
+
+We both have agreed that finding trainers who would be down to work with us and give pre-prototype input on how we would motivate people with our app should be the first thing to do- however that's less of a prototype, and more of a pre-prototype thing.
+
+In terms of prototypes I think the first prototype involving long distance client-trainer connection and social media functionality shows more promise, and therefore is a higher priority.
