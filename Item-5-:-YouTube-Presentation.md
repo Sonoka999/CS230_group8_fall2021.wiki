@@ -1,4 +1,8 @@
 A. Presenation YouTube - create a Youtube (accessible) presentation (<15 minutes) that goes over in detail your GitHub wiki-based documentation. The wiki must be clearly readable in your video and your voice must be clear and audible. You should discusses ALL items 1-4 in your document.
+
+https://youtu.be/kMNap3rnf6I
+
+
 B. Presentation Lightening Round Presentations In Person (see dlieverables below for date and time): your group will have approximately 5 minutes to do a speed presentation where you will discuss:
 ITEM 1-Company Name, Vision, Introduce your Team
 Discussion ONE point of your Ethics Policty (ITEM 3)
