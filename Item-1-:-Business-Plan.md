@@ -11,7 +11,6 @@ TwentyFive/Eight Fitness App
  
 Connect and provide fitness services and know-how in order to better the fitness of our customers while providing a platform for our trainers.
 There is no app that currently encourages people to get fit. There is no app that provides personalized fitness plans, and no platform for trainers.
-In addition, there isn't a dedicated social media app for fitness. In addition to connecting people, we are looking to sell fitness as a lifestyle, and something that you would go to for fun.
 
 Purpose- To provide an app that allows our users to connect with our trainers for personalized fitness training. Our trainers would provide personalized fitness plans based on the metrics that our users provide them with, whether manually entered or through data collected automatically through smart devices.
 
