@@ -61,6 +61,8 @@ I'm not sure if generating revenue for our business will be feasible for the fir
 
 -We would like to set up partnerships with local gyms and their trainers for people who would like to be trained in person. We should look to deploy this service in a city within 2-3 years. 
 
+-We would reach out to local business/events, and see if they are interested in doing advertisement for our app.
+
 -We might also want to open up a shop to sell products related to fitness and our app. We might deploy this before the open beta, so also within a year.
 
 -To help differentiate from our competitors- we should be transparent, and have an amazon review system, and perhaps in addition to that, we might want a verification or featuring system so that we might be able to impose our own quality control on our trainers.
