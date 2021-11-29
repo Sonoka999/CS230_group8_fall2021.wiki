@@ -12,7 +12,7 @@ TwoFive/Eight Fitness App
 Connect and provide fitness services and know-how in order to better the fitness of our customers while providing a platform for our trainers. In addition, we would connect users with each other, so that they might share biometrics to show their current progress to other users. They could also share information about fitness events, to encourage meetups.
 There is no app that provides personalized fitness plans, and no platform for trainers.
 
-Purpose- To provide an app that allows our users to connect with our trainers for personalized fitness training, and also connect ad draw motivation from other users. Our trainers would provide personalized fitness plans based on the metrics that our users provide them with, whether manually entered or through data collected automatically through smart devices. 
+Purpose- To provide an app that allows our users to connect with our trainers for personalized fitness training, and also connect and draw motivation from other users. Our trainers would provide personalized fitness plans based on the metrics that our users provide them with, whether manually entered or through data collected automatically through smart devices. 
 
 Values- Reliability and reputability in our services. Inspire commitment and consistency in our clients-.
 
