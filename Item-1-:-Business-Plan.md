@@ -35,8 +35,8 @@ Because our app will likely have some sort of social media function, we could dr
 
 **D. Teams - Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company. Read this for more detailed discussion and example.**
 
-Mohammed Loqman
 ![image](https://github.com/Sonoka999/CS230_group8_fall2021/blob/main/unnamed.jpg)
+Mohammed Loqman
 Mohammed is a student of Science at California State University East Bay. He is pursuing his bachelor’s degree in the field of computer science. Mohammed is also a member of the school’s IEEE club. He has worked on a lot of class projects throughout his school years; most notable of them was the Android fitness application. Mohammed also serves as a co-founder and COO at Fitness28/8. The goal of Fitness25/8 is to create a mobile software application where trainers and trainee can interact with each other in a more personalized setting. 
 
 ![image](https://github.com/Sonoka999/CS230_group8_fall2021/blob/main/webcam-toy-photo1%20(1).jpg)
