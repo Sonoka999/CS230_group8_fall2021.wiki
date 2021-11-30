@@ -36,8 +36,7 @@ Because our app will likely have some sort of social media function, we could dr
 **D. Teams - Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company. Read this for more detailed discussion and example.**
 
 ![image](https://github.com/Sonoka999/CS230_group8_fall2021/blob/main/unnamed.jpg)
-Mohammed Loqman
-Mohammed is a student of Science at California State University East Bay. He is pursuing his bachelor’s degree in the field of computer science. Mohammed is also a member of the school’s IEEE club. He has worked on a lot of class projects throughout his school years; most notable of them was the Android fitness application. Mohammed also serves as a co-founder and COO at Fitness25/8. 
+Mohammed Loqman is a student of Science at California State University East Bay. He is pursuing his bachelor’s degree in the field of computer science. Mohammed is also a member of the school’s IEEE club. He has worked on a lot of class projects throughout his school years; most notable of them was the Android fitness application. Mohammed also serves as a co-founder and COO at Fitness25/8. 
 
 ![image](https://github.com/Sonoka999/CS230_group8_fall2021/blob/main/webcam-toy-photo1%20(1).jpg)
 Luke Liu is a CS Major at CSUEB. Hoping to exercise his skills in mobile and website app development, he hopes he can use his skills to make a positive difference in the world. Luke is a co-founder at Fitness 25/8, and current acting CEO. He hopes that 25/8 will begin to make it easier for people around the world to live a healthier lifestyle.
