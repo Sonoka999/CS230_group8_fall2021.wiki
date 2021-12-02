@@ -18,7 +18,7 @@ Values- Reliability and reputability in our services. Inspire commitment and con
 
 Mission- Connecting people to their fitness. Our clients should be able to build positive connections from which they can draw positivity and motivation, and we will provide reliable trainers to help guide them.
 
-**C. External opportunites that exist -**
+### **C. External opportunites that exist **
 **here are some ideas you may consider:**
 **Opportunities like co-marketing (i.e. how your new headphones work great with nike shoes for a great workout)**
 **funding opportunities you found (through government, VCs, Angel investors,etc), **
