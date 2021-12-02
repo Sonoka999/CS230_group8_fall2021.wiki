@@ -44,11 +44,7 @@ Mohammed Loqman is a student of Science at California State University East Bay.
 Luke Liu is a CS Major at CSUEB. Hoping to exercise his skills in mobile and website app development, he hopes he can use his skills to make a positive difference in the world. Luke is a co-founder at Fitness 25/8, and current acting CEO. He hopes that 25/8 will begin to make it easier for people around the world to live a healthier lifestyle.
 
 
-**E. Strategy: for next 3 to 5 years. In addition, please share at least one case study of the closest potential competitor and what you learned from it in terms of maximizing the startups potential for the future.**
-**key milestones/checkpoints described by OKRs (read here about OKRS w/ Examples) as it relates to the tech product/service your company will offer.**
-**how to measure success metrics/measurables on your OKRs for your company. Read here about OKRs and Examples -- note Later in Item 4 you will describe experiements you will create to measure the success of your OKRs**
-**how to differentiate from other companies in the field?**
-**:**
+## E. Strategy
 
 Fiit (Different app, somewhat related.)
 Social Media networks (To learn how to create a positive website)
@@ -70,6 +66,6 @@ I'm not sure if generating revenue for our business will be feasible for the fir
 -To help differentiate from our competitors- we should be transparent, and have an amazon review system, and perhaps in addition to that, we might want a verification or featuring system so that we might be able to impose our own quality control on our trainers.
 
 
-**F. Slogan - summary in 6 words or less the company's goals/objectives (here are some I have used for different research projects/labs: brining mobility to the low vision, human-centric vision solving real problems).**
+## F. Slogan 
 
 Trust the process, and results will come.
