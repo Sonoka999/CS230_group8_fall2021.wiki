@@ -8,7 +8,7 @@ Therefore, we must be trustworthy and loyal to our clients at all times, and hon
 We at Fitness25/8  love to see our customers succeed using our app. Our main two priorities are customer and employee satisfaction. We love being able to create an app that could be used by customers from all parts of the world. We fear that the data the customers provide to us could be very sensitive to them and so we have a strict privacy policy that the data would not be shared anywhere. We know that staying fit is a hard task and getting the right fitness advice is even harder, so we love being able to create a platform where regular folks can get advice directly from the professionals. 
 
 
-## C:Summary
+## C. Summary
 1. Compassion
 2. Integrity
 3. Reliability
