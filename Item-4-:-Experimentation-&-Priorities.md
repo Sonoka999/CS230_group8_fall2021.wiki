@@ -1,4 +1,4 @@
-A. Experimentation (to test OKRs of Strategy) - restate your Strategy from the Business Proposal in terms of a series of experiments that the company will perform to test ideas. EXPRESS in DETAIL how you can cheaply create prototype (does not have to be functional...think outside box) to use in your experiments. Tell what TOOLS can you use to create your experiments. Tell how can you involve potential customers in your experiments. These Experiments will implement the measurables to see if you are successfully achieving your goals (OKRs)
+## A. Experimentation
 
 The first thing we would need to do is do some marketing and targeted advertisement for a "study", who would be our test group. We would hold different advertising campaigns for different groups- 1. individuals looking to connect to trainers for personalized fitness plans, but are currently unable to due scheduling/other issues, and 2. trainers looking to reach a larger audience of clients. 
 
@@ -18,7 +18,7 @@ The big question is whether our service is effective at getting clients and trai
 
 At this point, we can start thinking about how much our app would monetize all of these services for all prototypes, and how much we can charge for interactions made through our app on both sides.
 
-B. Priorities- Give which experiment/hypothesis you will test first --as it is a high priority
+## B. Priorities- Give which experiment/hypothesis you will test first --as it is a high priority
 
 We both have agreed that finding trainers who would be down to work with us and give pre-prototype input on how we would motivate people with our app should be the first thing to do- however that's less of a prototype, and more of a pre-prototype thing.
 
