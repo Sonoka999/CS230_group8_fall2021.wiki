@@ -1,6 +1,6 @@
 500 word minimum
 
-### **A. Company Name**
+##  **A. Company Name**
 
 TwoFive/Eight Fitness App
 
