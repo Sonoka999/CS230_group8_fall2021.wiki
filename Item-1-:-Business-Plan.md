@@ -35,7 +35,7 @@ Perhaps it might be more feasible to partner with another fitness startup lookin
 
 Because our app will likely have some sort of social media function, we could draw funding from people who want to advertise fitness events to local people on our app. This would require a working (and relatively popular) prototype being used by a sizeable amount of people, however.
 
-**D. Teams - Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company. Read this for more detailed discussion and example.**
+## **D. Teams 
 
 ![image](https://github.com/Sonoka999/CS230_group8_fall2021/blob/main/unnamed.jpg)
 Mohammed Loqman is a student of Science at California State University East Bay. He is pursuing his bachelor’s degree in the field of computer science. Mohammed is also a member of the school’s IEEE club. He has worked on a lot of class projects throughout his school years; most notable of them was the Android fitness application. Mohammed also serves as a co-founder and COO at Fitness25/8. 
