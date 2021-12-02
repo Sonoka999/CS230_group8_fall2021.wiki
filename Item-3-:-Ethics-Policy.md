@@ -24,7 +24,7 @@ Dress code is very important in a social setting, so we plan to make our app as 
 Transparency is a basis for trust between a company and its users. We plan to be as transparent as possible to our customers, so we could built a strong bond between us. 
 
 
-## Board:
+## Board
 
 Chamanth Palihapitiya
 
