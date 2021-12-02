@@ -18,7 +18,7 @@ The big question is whether our service is effective at getting clients and trai
 
 At this point, we can start thinking about how much our app would monetize all of these services for all prototypes, and how much we can charge for interactions made through our app on both sides.
 
-## B. Priorities- Give which experiment/hypothesis you will test first --as it is a high priority
+## B. Priorities
 
 We both have agreed that finding trainers who would be down to work with us and give pre-prototype input on how we would motivate people with our app should be the first thing to do- however that's less of a prototype, and more of a pre-prototype thing.
 
