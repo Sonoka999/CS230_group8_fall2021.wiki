@@ -1,6 +1,6 @@
 500 word minimum
 
-### **A. Company Name of Ficticious Company (make it a name you would like --treat this like a real startup). Remember this must be a tech company.**
+### **A. Company Name**
 
 TwoFive/Eight Fitness App
 
